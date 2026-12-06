@@ -15,6 +15,7 @@ Fundamentos-de-Seguridad-de-la-Informacion/
 │   ├── Lab2-FDSI/
 │   ├── Lab3-FDSI/          (incluye también el Laboratorio 5, AppSec, sobre el mismo tema)
 │   ├── Lab4-FDSI/
+│   ├── Lab6-FDSI/
 │   └── Lab7-FDSI/
 └── Proyectos/
     └── agentguard-core/

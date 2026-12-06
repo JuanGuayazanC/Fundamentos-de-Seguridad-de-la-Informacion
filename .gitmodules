@@ -18,3 +18,7 @@
 	path = Proyectos/agentguard-core
 	url = https://github.com/AgentGuard-FDSI/agentguard-core.git
 	branch = main
+[submodule "Laboratorios/Lab6-FDSI"]
+	path = Laboratorios/Lab6-FDSI
+	url = https://github.com/JuanGuayazanC/Lab6-FDSI.git
+	branch = main
