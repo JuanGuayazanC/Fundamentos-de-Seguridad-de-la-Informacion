@@ -12,11 +12,11 @@ Escuela Colombiana de Ingeniería Julio Garavito
 ```
 Fundamentos-de-Seguridad-de-la-Informacion/
 ├── Laboratorios/
-│   ├── Lab2-FDSI/
-│   ├── Lab3-FDSI/          (incluye también el Laboratorio 5, AppSec, sobre el mismo tema)
-│   ├── Lab4-FDSI/
-│   ├── Lab6-FDSI/
-│   └── Lab7-FDSI/
+│   ├── Modelado-de-Amenazas-Registro-Vehiculos-FDSI/
+│   ├── Red-Blue-Team-y-AppSec-FDSI/      (incluye el Laboratorio 3 y el Laboratorio 5)
+│   ├── Lab4-FDSI/                         (Reverse Engineering CTF)
+│   ├── Ingenieria-Inversa-Ghidra-FDSI/
+│   └── AI-Security-Arena-FDSI/
 └── Proyectos/
     └── agentguard-core/
 ```
@@ -35,7 +35,7 @@ Fundamentos-de-Seguridad-de-la-Informacion/
 ## Cosas a tener en cuenta
 
 - Cada submódulo es un repositorio independiente con su propio historial y README.
-- `Lab3-FDSI` es privado y de trabajo en equipo. Cubre dos laboratorios sobre el mismo tema: el Laboratorio 3 (Red vs Blue) y el Laboratorio 5 (AppSec).
+- `Red-Blue-Team-y-AppSec-FDSI` es privado y de trabajo en equipo. Cubre dos laboratorios sobre el mismo tema: el Laboratorio 3 (Red vs Blue) y el Laboratorio 5 (AppSec).
 - `Lab4-FDSI` vive en la cuenta de `brloa05` y se enlaza como submódulo: necesitas acceso a ese repositorio para clonarlo.
 - `Proyectos/agentguard-core` es el núcleo del proyecto AgentGuard; el frontend y el andimarket están en sus propios repos de la organización `AgentGuard-FDSI`.
 
