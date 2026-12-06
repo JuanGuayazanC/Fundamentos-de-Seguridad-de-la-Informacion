@@ -6,8 +6,8 @@
 	path = Laboratorios/Red-Blue-Team-y-AppSec-FDSI
 	url = https://github.com/JuanGuayazanC/Red-Blue-Team-y-AppSec-FDSI.git
 	branch = main
-[submodule "Laboratorios/Lab4-FDSI"]
-	path = Laboratorios/Lab4-FDSI
+[submodule "Laboratorios/Ingenieria-Inversa-CTF-FDSI"]
+	path = Laboratorios/Ingenieria-Inversa-CTF-FDSI
 	url = https://github.com/brloa05/fdsi-lab04-reverse.git
 	branch = main
 [submodule "Laboratorios/Ingenieria-Inversa-Ghidra-FDSI"]
