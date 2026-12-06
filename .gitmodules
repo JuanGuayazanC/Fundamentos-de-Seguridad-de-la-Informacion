@@ -1,24 +1,24 @@
-[submodule "Laboratorios/Lab2-FDSI"]
-	path = Laboratorios/Lab2-FDSI
-	url = https://github.com/JuanGuayazanC/Lab2-FDSI.git
+[submodule "Laboratorios/Modelado-de-Amenazas-Registro-Vehiculos-FDSI"]
+	path = Laboratorios/Modelado-de-Amenazas-Registro-Vehiculos-FDSI
+	url = https://github.com/JuanGuayazanC/Modelado-de-Amenazas-Registro-Vehiculos-FDSI.git
 	branch = main
-[submodule "Laboratorios/Lab3-FDSI"]
-	path = Laboratorios/Lab3-FDSI
-	url = https://github.com/JuanGuayazanC/Lab3-FDSI.git
+[submodule "Laboratorios/Red-Blue-Team-y-AppSec-FDSI"]
+	path = Laboratorios/Red-Blue-Team-y-AppSec-FDSI
+	url = https://github.com/JuanGuayazanC/Red-Blue-Team-y-AppSec-FDSI.git
 	branch = main
 [submodule "Laboratorios/Lab4-FDSI"]
 	path = Laboratorios/Lab4-FDSI
 	url = https://github.com/brloa05/fdsi-lab04-reverse.git
 	branch = main
-[submodule "Laboratorios/Lab7-FDSI"]
-	path = Laboratorios/Lab7-FDSI
-	url = https://github.com/JuanGuayazanC/-lab7-FDSI.git
+[submodule "Laboratorios/Ingenieria-Inversa-Ghidra-FDSI"]
+	path = Laboratorios/Ingenieria-Inversa-Ghidra-FDSI
+	url = https://github.com/JuanGuayazanC/Ingenieria-Inversa-Ghidra-FDSI.git
+	branch = main
+[submodule "Laboratorios/AI-Security-Arena-FDSI"]
+	path = Laboratorios/AI-Security-Arena-FDSI
+	url = https://github.com/JuanGuayazanC/AI-Security-Arena-FDSI.git
 	branch = main
 [submodule "Proyectos/agentguard-core"]
 	path = Proyectos/agentguard-core
 	url = https://github.com/AgentGuard-FDSI/agentguard-core.git
-	branch = main
-[submodule "Laboratorios/Lab6-FDSI"]
-	path = Laboratorios/Lab6-FDSI
-	url = https://github.com/JuanGuayazanC/Lab6-FDSI.git
 	branch = main
