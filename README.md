@@ -40,6 +40,13 @@ Fundamentos-de-Seguridad-de-la-Informacion/
 - `Red-Blue-Team-y-AppSec-FDSI` es un repositorio de trabajo en equipo que cubre dos laboratorios sobre el mismo tema: el Laboratorio 3 (Red vs Blue) y el Laboratorio 5 (AppSec).
 - `Proyectos/agentguard-core` es el núcleo del proyecto AgentGuard; el frontend y el andimarket están en sus propios repos de la organización `AgentGuard-FDSI`.
 
+## Herramientas
+
+- **Ghidra** y **GDB** — ingeniería inversa de ejecutables y retos CTF.
+- **DFD y STRIDE** — modelado de amenazas.
+- **Python** y **Shell** — simuladores, ataques y scripts de los laboratorios.
+- **LaTeX** — informes de los laboratorios.
+
 ## Cómo usar este repositorio
 
 Este repositorio no contiene código directamente: es una colección de repositorios independientes (laboratorios y proyecto), organizados por carpetas. Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
