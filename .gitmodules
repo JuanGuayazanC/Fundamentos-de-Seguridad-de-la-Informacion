@@ -1,3 +1,7 @@
+[submodule "Laboratorios/Modelado-de-Amenazas-Registro-Vehiculos-FDSI"]
+	path = Laboratorios/Modelado-de-Amenazas-Registro-Vehiculos-FDSI
+	url = https://github.com/JuanGuayazanC/Modelado-de-Amenazas-Registro-Vehiculos-FDSI.git
+	branch = main
 [submodule "Laboratorios/Red-Blue-Team-y-AppSec-FDSI"]
 	path = Laboratorios/Red-Blue-Team-y-AppSec-FDSI
 	url = https://github.com/JuanGuayazanC/Red-Blue-Team-y-AppSec-FDSI.git
@@ -5,6 +9,10 @@
 [submodule "Laboratorios/Ingenieria-Inversa-CTF-FDSI"]
 	path = Laboratorios/Ingenieria-Inversa-CTF-FDSI
 	url = https://github.com/brloa05/fdsi-lab04-reverse.git
+	branch = main
+[submodule "Laboratorios/Ingenieria-Inversa-Ghidra-FDSI"]
+	path = Laboratorios/Ingenieria-Inversa-Ghidra-FDSI
+	url = https://github.com/JuanGuayazanC/Ingenieria-Inversa-Ghidra-FDSI.git
 	branch = main
 [submodule "Laboratorios/AI-Security-Arena-FDSI"]
 	path = Laboratorios/AI-Security-Arena-FDSI
