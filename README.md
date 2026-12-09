@@ -14,10 +14,8 @@ Escuela Colombiana de Ingeniería Julio Garavito
 ```
 Fundamentos-de-Seguridad-de-la-Informacion/
 ├── Laboratorios/
-│   ├── Modelado-de-Amenazas-Registro-Vehiculos-FDSI/
 │   ├── Red-Blue-Team-y-AppSec-FDSI/
 │   ├── Ingenieria-Inversa-CTF-FDSI/
-│   ├── Ingenieria-Inversa-Ghidra-FDSI/
 │   └── AI-Security-Arena-FDSI/
 └── Proyectos/
     └── agentguard-core/
