@@ -9,6 +9,12 @@ Cada submódulo es un repositorio independiente con su propio historial de commi
 [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
 Escuela Colombiana de Ingeniería Julio Garavito
 
+## Información académica
+
+**Unidad académica:** Decanatura Ingeniería de Sistemas (ISIS)  
+**Programa:** Ingeniería de Sistemas  
+**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito  
+
 ## Estructura del proyecto
 
 ```
